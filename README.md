@@ -105,9 +105,9 @@ Step 6: Verify the output
 3. Check the timing of each traffic signal.
 4. Repeat the experiment by pressing the button multiple times.
 # OUTPUT
-*CIRCUIT CONNECTION*
-
-*CODE EXECUTION OUTPUT*
+* Python code
+* Circuit Connection
+* Code Execution Output
 
 # Result
 The button-controlled traffic signal system was designed and simulated successfully using Raspberry Pi. The push button was used to trigger the traffic signal sequence, and the Red, Yellow, and Green LEDs operated according to the programmed logic.
