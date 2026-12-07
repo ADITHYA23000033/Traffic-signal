@@ -1,7 +1,7 @@
 # EXPERIMENT 01 - Simulation of a Button-Controlled Traffic Signal System Using Raspberry Pi
-NAME:
+## Name:
 
-ROLL NO:
+## Reg No:
 
 # Aim:
 To design and simulate a traffic signal control system using Raspberry Pi, where a push button is used to control the traffic signal sequence.
