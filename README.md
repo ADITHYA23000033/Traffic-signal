@@ -3,13 +3,8 @@ NAME:
 
 ROLL NO:
 
-# AIM:
+# Aim:
 To design and simulate a traffic signal control system using Raspberry Pi, where a push button is used to control the traffic signal sequence.
-# Description
-
-This project demonstrates a basic traffic light control system using Raspberry Pi GPIO pins. Three LEDs represent the traffic signal lights: Red, Yellow, and Green. A push button is used to control the signal operation.
-
-When the button is pressed, the Raspberry Pi detects the input and changes the traffic signal according to the programmed sequence. The project demonstrates GPIO input/output operations, button interfacing, conditional statements, and time-delay functions.
 
 # Components Required
 
@@ -28,25 +23,7 @@ Resistors
 Connecting wires
 
 Raspberry Pi simulation environment
-# Working Principle
 
-The Raspberry Pi initializes the GPIO pins connected to the LEDs and push button.
-
-Initially, the traffic signal remains in the default state.
-
-When the push button is pressed, the Raspberry Pi detects the button input.
-
-The traffic signal changes according to the programmed sequence.
-
-The LEDs indicate the traffic conditions:
-
-Red LED – Stop
-
-Yellow LED – Wait
-
-Green LED – Go
-
-The process continues based on button activation.
 # Theory
 A traffic signal control system is an embedded system used to regulate the movement of vehicles and pedestrians at road intersections. It uses three lights: Red, Yellow, and Green to indicate different traffic conditions.
 
@@ -104,7 +81,7 @@ Step 6: Verify the output
 2. Verify the ON/OFF conditions of all three LEDs.
 3. Check the timing of each traffic signal.
 4. Repeat the experiment by pressing the button multiple times.
-# OUTPUT
+# Output
 * Python code
 * Circuit Connection
 * Code Execution Output
